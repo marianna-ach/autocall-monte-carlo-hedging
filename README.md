@@ -1,4 +1,4 @@
-# Athena Autocallable Note — Monte Carlo Pricing, Greeks & Dynamic Delta-Hedging Engine
+# Athena Autocallable Note - Monte Carlo Pricing, Greeks & Dynamic Delta-Hedging Engine
 
 A vectorized Python quantitative finance engine to price **Athena Autocallable structured notes**, compute pathwise sensitivities (Delta, Gamma, Vega) via variance-reduced Monte Carlo, and simulate **dynamic Delta-hedging replication P&L** across rebalancing frequencies.
 
