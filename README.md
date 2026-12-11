@@ -34,6 +34,8 @@ autocall-monte-carlo-hedging/
 ├── figures/               # Generated pricing, Greeks & hedging P&L diagnostics
 └── main.py                # End-to-end simulation & visualization script
 
+```
+
 ### Key Quantitative Features
 * **Exact Log-Normal Diffusion & Antithetic Variates:** Simulates $S_{t+\Delta t} = S_t \exp\left((r - q - \frac{1}{2}\sigma^2)\Delta t + \sigma\sqrt{\Delta t}\,Z\right)$ pairing $(Z, -Z)$ to halve Monte Carlo standard error.
 * **Common Random Numbers (CRN) Greeks:** Central finite-difference bumps ($\pm 1\%$ spot, $\pm 1\%$ vol) reuse identical Brownian paths (`seed`) to eliminate Monte Carlo noise in Delta, Gamma, and Vega estimation.
